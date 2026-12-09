@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# YOLO training results
+runs/
+
+# Dataset
+dataset/
+datasets/
+
+# Model files
+*.onnx
+*.hef
+
+# Runtime logs
+logs/
+*.log
+*.csv
+
+# Generated defect images
+defect_images/
+*.jpg
+*.jpeg
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+x64/
+Debug/
+Release/
+
+# 실행 결과·로컬 데이터
+*.db
+*.db-shm
+*.db-wal
+*.log
+logs/
